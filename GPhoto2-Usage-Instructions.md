@@ -48,4 +48,4 @@ The manual is comprehensive. Make sure to check there for issues as well.
 http://www.gphoto.org/doc/manual/
 
 ## Last Updated
-Authored by Timothy (April 2021)
+Authored by @tijaci (April 2021)
